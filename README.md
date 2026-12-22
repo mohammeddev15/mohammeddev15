@@ -84,7 +84,7 @@ Qt Academy (11/38) · Technical English · Qt certification path · API key prot
 ### 📫 Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-mohammeddev15-181717?style=flat&logo=github&logoColor=white)](https://github.com/mohammeddev15)
-[![Email](https://img.shields.io/badge/Email-your--link-EA4335?style=flat&logo=gmail&logoColor=white)](your-link)
-[![Instagram](https://img.shields.io/badge/Instagram-your--link-E4405F?style=flat&logo=instagram&logoColor=white)](your-link)
+[![Email](https://img.shields.io/badge/Email-your--link-EA4335?style=flat&logo=gmail&logoColor=white)](https://programmermohamed62@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-your--link-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mohamedprogrammer783/)
 
 > Open to remote collaboration on Qt / C++ projects — feel free to open an issue or a PR.
